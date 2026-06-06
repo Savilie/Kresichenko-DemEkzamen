@@ -38,4 +38,8 @@ files/ - папка с диаграммами, docx файлами
  - Админ: 94d5ous@gmail.com / uzWC67
  - Менеджер: ptec8ym@yahoo.com / LdNyos
  - Авторизованный клиент: yzls62@outlook.com / JlFRCZ     -   функционал, согласно заданию, ничем не отличается от роли "Гость" 
- 
+
+
+
+=== Ссылка на github:
+ - https://github.com/Savilie/Kresichenko-DemEkzamen
